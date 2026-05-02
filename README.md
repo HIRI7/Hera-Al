@@ -1,4 +1,5 @@
 Hi , I am Hera
+
 Aspiring Data Analyst | SQL | Excel | Power BI | Python 
 
 I’m an aspiring Data Analyst currently building hands-on projects in Excel and Power BI, with a focus on understanding how data translates into business decisions.
