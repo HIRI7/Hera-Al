@@ -14,7 +14,7 @@ What I’m currently working on-
 
 Skills
 
-1) SQL - Joins, Aggregations (in progress: window functions)
+1) SQL - Joins, Aggregations ,Window Functions
 2) Excel - Pivot Tables, Lookup Functions, Dashboard Creation ,Power query
 3) Power BI – Data Visualization, Interactive Reports
 4) Python – Pandas for data cleaning and basic analysis
